@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-04T10:35:04 IST" name="Suite" finished-at="2026-12-04T10:36:26 IST" duration-ms="81418">
+    <groups>
+      <group name="SmokeTest">
+        <method signature="CreateContactTest.createcontest()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" name="createcontest" class="comcast.crm.contactTest.CreateContactTest"/>
+      </group> <!-- SmokeTest -->
+      <group name="regretionTest">
+        <method signature="CreateContactTest.createContestwithSupportDate()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" name="createContestwithSupportDate" class="comcast.crm.contactTest.CreateContactTest"/>
+        <method signature="CreateContactTest.createcontestwithorg()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" name="createcontestwithorg" class="comcast.crm.contactTest.CreateContactTest"/>
+        <method signature="CreateContactWithOrg.createcontestwithorg()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" name="createcontestwithorg" class="comcast.crm.contactTest.CreateContactWithOrg"/>
+      </group> <!-- regretionTest -->
+    </groups>
+    <test started-at="2026-12-04T10:35:04 IST" name="Test" finished-at="2026-12-04T10:36:26 IST" duration-ms="81418">
+      <class name="comcast.crm.contactTest.CreateContactWithOrg">
+        <test-method is-config="true" signature="confiBS()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:04 IST" name="confiBS" finished-at="2026-12-04T10:35:04 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:04 IST" name="configBC" finished-at="2026-12-04T10:35:14 IST" duration-ms="9707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBm()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:14 IST" name="configBm" finished-at="2026-12-04T10:35:24 IST" duration-ms="10137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBm -->
+        <test-method signature="createcontestwithorg()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:24 IST" name="createcontestwithorg" finished-at="2026-12-04T10:35:38 IST" duration-ms="13948" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createcontestwithorg -->
+        <test-method is-config="true" signature="confiBM()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:38 IST" name="confiBM" finished-at="2026-12-04T10:35:39 IST" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBM -->
+        <test-method is-config="true" signature="confiAM()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:35:39 IST" name="confiAM" finished-at="2026-12-04T10:35:39 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAM -->
+        <test-method is-config="true" signature="confiAS()[pri:0, instance:comcast.crm.contactTest.CreateContactWithOrg@24269709]" started-at="2026-12-04T10:36:26 IST" name="confiAS" finished-at="2026-12-04T10:36:26 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAS -->
+      </class> <!-- comcast.crm.contactTest.CreateContactWithOrg -->
+      <class name="comcast.crm.contactTest.CreateContactTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:35:39 IST" name="configBC" finished-at="2026-12-04T10:35:40 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBm()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:35:40 IST" name="configBm" finished-at="2026-12-04T10:35:48 IST" duration-ms="8333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBm -->
+        <test-method signature="createContestwithSupportDate()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:35:48 IST" name="createContestwithSupportDate" finished-at="2026-12-04T10:35:58 IST" duration-ms="9662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContestwithSupportDate -->
+        <test-method is-config="true" signature="confiBM()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:35:58 IST" name="confiBM" finished-at="2026-12-04T10:35:59 IST" duration-ms="1151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBM -->
+        <test-method is-config="true" signature="configBm()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:35:59 IST" name="configBm" finished-at="2026-12-04T10:36:00 IST" duration-ms="623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBm -->
+        <test-method signature="createcontest()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:00 IST" name="createcontest" finished-at="2026-12-04T10:36:07 IST" duration-ms="7417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createcontest -->
+        <test-method is-config="true" signature="confiBM()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:07 IST" name="confiBM" finished-at="2026-12-04T10:36:08 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBM -->
+        <test-method is-config="true" signature="configBm()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:08 IST" name="configBm" finished-at="2026-12-04T10:36:09 IST" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBm -->
+        <test-method signature="createcontestwithorg()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:09 IST" name="createcontestwithorg" finished-at="2026-12-04T10:36:24 IST" duration-ms="15288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createcontestwithorg -->
+        <test-method is-config="true" signature="confiBM()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:24 IST" name="confiBM" finished-at="2026-12-04T10:36:26 IST" duration-ms="1567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBM -->
+        <test-method is-config="true" signature="confiAM()[pri:0, instance:comcast.crm.contactTest.CreateContactTest@b3ca52e]" started-at="2026-12-04T10:36:26 IST" name="confiAM" finished-at="2026-12-04T10:36:26 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAM -->
+      </class> <!-- comcast.crm.contactTest.CreateContactTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
